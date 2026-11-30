@@ -4,7 +4,7 @@
     "href": "semesters.html",
     "title": "Semester Data",
     "section": "",
-    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n78\n17220\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
+    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n78\n17262\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
   },
   {
     "objectID": "generated/tree_205575.html",
@@ -851,7 +851,7 @@
     "href": "generated/tree_205377.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205377\nCommon Name: staghorn sumac\nPlant Nickname: 146 staghorn sumac\nTag: 146\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1010 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nFalling leaves\n517\n2020-02-17\n2026-11-20\n\n\nLeaves\n516\n2020-02-17\n2026-11-20\n\n\nColored leaves\n515\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n503\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n501\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n499\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n499\n2020-02-17\n2026-11-18\n\n\nFruits\n492\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n491\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n458\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-17\n2026-11-18"
+    "text": "Tree ID: 205377\nCommon Name: staghorn sumac\nPlant Nickname: 146 staghorn sumac\nTag: 146\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1010 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nFalling leaves\n517\n2020-02-17\n2026-11-20\n\n\nLeaves\n516\n2020-02-17\n2026-11-20\n\n\nColored leaves\n515\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n503\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n501\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n499\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n499\n2020-02-17\n2026-11-18\n\n\nFruits\n492\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n491\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n458\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-17\n2026-11-18"
   },
   {
     "objectID": "generated/tree_205377.html#location-map",
@@ -865,7 +865,7 @@
     "href": "generated/tree_205377.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1010 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1010 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205377.html#observation-summary",
@@ -879,7 +879,7 @@
     "href": "generated/tree_205375.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205375\nCommon Name: staghorn sumac\nPlant Nickname: 144 staghorn sumac\nTag: 144\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1020 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n560\n2020-02-17\n2026-11-20\n\n\nColored leaves\n527\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n527\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n525\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n519\n2020-02-17\n2026-10-31\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-10-31\n\n\nBreaking leaf buds\n517\n2020-02-17\n2026-10-31\n\n\nFruits\n487\n2020-02-17\n2026-10-31\n\n\nRipe fruits\n485\n2020-02-17\n2026-10-31\n\n\nIncreasing leaf size\n473\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n48\n2026-02-17\n2026-10-31"
+    "text": "Tree ID: 205375\nCommon Name: staghorn sumac\nPlant Nickname: 144 staghorn sumac\nTag: 144\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1020 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n560\n2020-02-17\n2026-11-20\n\n\nColored leaves\n527\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n527\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n525\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n519\n2020-02-17\n2026-10-31\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-10-31\n\n\nBreaking leaf buds\n517\n2020-02-17\n2026-10-31\n\n\nFruits\n487\n2020-02-17\n2026-10-31\n\n\nRipe fruits\n485\n2020-02-17\n2026-10-31\n\n\nIncreasing leaf size\n473\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n48\n2026-02-17\n2026-10-31"
   },
   {
     "objectID": "generated/tree_205375.html#location-map",
@@ -893,7 +893,7 @@
     "href": "generated/tree_205375.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1020 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1020 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205375.html#observation-summary",
@@ -907,7 +907,7 @@
     "href": "generated/tree_205373.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205373\nCommon Name: staghorn sumac\nPlant Nickname: 142 staghorn sumac\nTag: 142\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 678 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n413\n2020-02-17\n2026-11-13\n\n\nColored leaves\n406\n2020-02-17\n2026-11-13\n\n\nFalling leaves\n402\n2020-02-17\n2026-11-13\n\n\nRecent fruit or seed drop\n388\n2020-02-17\n2026-11-13\n\n\nFlowers or flower buds\n377\n2020-02-17\n2026-11-13\n\n\nBreaking leaf buds\n375\n2020-02-17\n2026-11-13\n\n\nFruits\n372\n2020-02-17\n2026-11-13\n\n\nOpen flowers\n370\n2020-02-17\n2026-11-13\n\n\nRipe fruits\n369\n2020-02-17\n2026-11-13\n\n\nIncreasing leaf size\n348\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n30\n2026-02-20\n2026-11-13"
+    "text": "Tree ID: 205373\nCommon Name: staghorn sumac\nPlant Nickname: 142 staghorn sumac\nTag: 142\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 678 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n413\n2020-02-17\n2026-11-13\n\n\nColored leaves\n406\n2020-02-17\n2026-11-13\n\n\nFalling leaves\n402\n2020-02-17\n2026-11-13\n\n\nRecent fruit or seed drop\n388\n2020-02-17\n2026-11-13\n\n\nFlowers or flower buds\n377\n2020-02-17\n2026-11-13\n\n\nBreaking leaf buds\n375\n2020-02-17\n2026-11-13\n\n\nFruits\n372\n2020-02-17\n2026-11-13\n\n\nOpen flowers\n370\n2020-02-17\n2026-11-13\n\n\nRipe fruits\n369\n2020-02-17\n2026-11-13\n\n\nIncreasing leaf size\n348\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n30\n2026-02-20\n2026-11-13"
   },
   {
     "objectID": "generated/tree_205373.html#location-map",
@@ -921,7 +921,7 @@
     "href": "generated/tree_205373.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 678 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 678 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205373.html#observation-summary",
@@ -935,7 +935,7 @@
     "href": "generated/tree_205371.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205371\nCommon Name: staghorn sumac\nPlant Nickname: 140 staghorn sumac\nTag: 140\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 860 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n487\n2020-02-17\n2026-11-20\n\n\nColored leaves\n477\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n476\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n455\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n445\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n439\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n438\n2020-02-17\n2026-11-20\n\n\nFruits\n433\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n433\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n408\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
+    "text": "Tree ID: 205371\nCommon Name: staghorn sumac\nPlant Nickname: 140 staghorn sumac\nTag: 140\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n488\n2020-02-17\n2026-11-28\n\n\nColored leaves\n478\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n477\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n456\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n446\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n440\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n439\n2020-02-17\n2026-11-28\n\n\nFruits\n434\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n434\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n408\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205371.html#location-map",
@@ -949,21 +949,21 @@
     "href": "generated/tree_205371.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 860 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205371.html#observation-summary",
     "href": "generated/tree_205371.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n487\n2020-02-17\n2026-11-20\n\n\nColored leaves\n477\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n476\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n455\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n445\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n439\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n438\n2020-02-17\n2026-11-20\n\n\nFruits\n433\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n433\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n408\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n488\n2020-02-17\n2026-11-28\n\n\nColored leaves\n478\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n477\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n456\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n446\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n440\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n439\n2020-02-17\n2026-11-28\n\n\nFruits\n434\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n434\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n408\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205369.html",
     "href": "generated/tree_205369.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205369\nCommon Name: sugar maple\nPlant Nickname: 138 sugar maple\nTag: 138\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 984 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n589\n2020-02-17\n2026-11-05\n\n\nFalling leaves\n580\n2020-02-17\n2026-11-05\n\n\nColored leaves\n578\n2020-02-17\n2026-11-05\n\n\nRecent fruit or seed drop\n571\n2020-02-17\n2026-11-05\n\n\nBreaking leaf buds\n552\n2020-02-17\n2026-11-05\n\n\nFlowers or flower buds\n547\n2020-02-17\n2026-11-05\n\n\nFruits\n547\n2020-02-17\n2026-11-05\n\n\nRipe fruits\n547\n2020-02-17\n2026-11-05\n\n\nOpen flowers\n545\n2020-02-17\n2026-11-05\n\n\nPollen release (flowers)\n541\n2020-02-17\n2026-11-05\n\n\nIncreasing leaf size\n515\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n34\n2026-02-16\n2026-11-05"
+    "text": "Tree ID: 205369\nCommon Name: sugar maple\nPlant Nickname: 138 sugar maple\nTag: 138\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 984 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n589\n2020-02-17\n2026-11-05\n\n\nFalling leaves\n580\n2020-02-17\n2026-11-05\n\n\nColored leaves\n578\n2020-02-17\n2026-11-05\n\n\nRecent fruit or seed drop\n571\n2020-02-17\n2026-11-05\n\n\nBreaking leaf buds\n552\n2020-02-17\n2026-11-05\n\n\nFlowers or flower buds\n547\n2020-02-17\n2026-11-05\n\n\nFruits\n547\n2020-02-17\n2026-11-05\n\n\nRipe fruits\n547\n2020-02-17\n2026-11-05\n\n\nOpen flowers\n545\n2020-02-17\n2026-11-05\n\n\nPollen release (flowers)\n541\n2020-02-17\n2026-11-05\n\n\nIncreasing leaf size\n515\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n34\n2026-02-16\n2026-11-05"
   },
   {
     "objectID": "generated/tree_205369.html#location-map",
@@ -977,7 +977,7 @@
     "href": "generated/tree_205369.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 984 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 984 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205369.html#observation-summary",
@@ -991,7 +991,7 @@
     "href": "generated/tree_205367.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205367\nCommon Name: sugar maple\nPlant Nickname: 136 sugar maple\nTag: 136\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 775 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n467\n2020-02-17\n2026-11-20\n\n\nColored leaves\n455\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n454\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n429\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n426\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n417\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n416\n2020-02-17\n2026-11-20\n\n\nFruits\n410\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n409\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n405\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-20"
+    "text": "Tree ID: 205367\nCommon Name: sugar maple\nPlant Nickname: 136 sugar maple\nTag: 136\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 776 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n467\n2020-02-17\n2026-11-20\n\n\nColored leaves\n456\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n455\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n430\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n426\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n418\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n417\n2020-02-17\n2026-11-28\n\n\nFruits\n411\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n410\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n406\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205367.html#location-map",
@@ -1005,21 +1005,21 @@
     "href": "generated/tree_205367.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 775 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 776 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205367.html#observation-summary",
     "href": "generated/tree_205367.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n467\n2020-02-17\n2026-11-20\n\n\nColored leaves\n455\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n454\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n429\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n426\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n417\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n416\n2020-02-17\n2026-11-20\n\n\nFruits\n410\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n409\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n405\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-20"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n467\n2020-02-17\n2026-11-20\n\n\nColored leaves\n456\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n455\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n430\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n426\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n418\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n417\n2020-02-17\n2026-11-28\n\n\nFruits\n411\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n410\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n406\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n40\n2026-02-21\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205365.html",
     "href": "generated/tree_205365.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205365\nCommon Name: sugar maple\nPlant Nickname: 134 sugar maple\nTag: 134\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 917 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n531\n2020-02-17\n2026-11-18\n\n\nColored leaves\n504\n2020-02-17\n2026-11-18\n\n\nFalling leaves\n497\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n494\n2020-02-17\n2026-11-18\n\n\nBreaking leaf buds\n474\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n467\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n467\n2020-02-17\n2026-11-18\n\n\nPollen release (flowers)\n458\n2020-02-17\n2026-11-18\n\n\nFruits\n456\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n455\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n430\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n49\n2026-02-19\n2026-11-18"
+    "text": "Tree ID: 205365\nCommon Name: sugar maple\nPlant Nickname: 134 sugar maple\nTag: 134\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 917 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n531\n2020-02-17\n2026-11-18\n\n\nColored leaves\n504\n2020-02-17\n2026-11-18\n\n\nFalling leaves\n497\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n494\n2020-02-17\n2026-11-18\n\n\nBreaking leaf buds\n474\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n467\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n467\n2020-02-17\n2026-11-18\n\n\nPollen release (flowers)\n458\n2020-02-17\n2026-11-18\n\n\nFruits\n456\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n455\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n430\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n49\n2026-02-19\n2026-11-18"
   },
   {
     "objectID": "generated/tree_205365.html#location-map",
@@ -1033,7 +1033,7 @@
     "href": "generated/tree_205365.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 917 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 917 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205365.html#observation-summary",
@@ -1047,7 +1047,7 @@
     "href": "generated/tree_205362.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205362\nCommon Name: sugar maple\nPlant Nickname: 132 sugar maple\nTag: 132\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1869 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n1115\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n1077\n2020-02-17\n2026-11-20\n\n\nColored leaves\n1075\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n1064\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n1021\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n1021\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n1015\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n999\n2020-02-17\n2026-11-20\n\n\nFruits\n997\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n989\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n925\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n102\n2026-02-17\n2026-11-20"
+    "text": "Tree ID: 205362\nCommon Name: sugar maple\nPlant Nickname: 132 sugar maple\nTag: 132\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1869 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n1115\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n1077\n2020-02-17\n2026-11-20\n\n\nColored leaves\n1075\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n1064\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n1021\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n1021\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n1015\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n999\n2020-02-17\n2026-11-20\n\n\nFruits\n997\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n989\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n925\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n102\n2026-02-17\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205362.html#location-map",
@@ -1061,7 +1061,7 @@
     "href": "generated/tree_205362.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1869 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1869 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205362.html#observation-summary",
@@ -1075,7 +1075,7 @@
     "href": "generated/tree_205360.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205360\nCommon Name: sugar maple\nPlant Nickname: 130 sugar maple\nTag: 130\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1034 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n586\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n564\n2020-02-17\n2026-11-20\n\n\nColored leaves\n538\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n538\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n537\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n537\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n524\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n511\n2020-02-17\n2025-11-27\n\n\nFruits\n504\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n504\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n493\n2020-02-17\n2026-11-20\n\n\nEarly season leaf expansion\n41\n2026-02-19\n2026-11-20"
+    "text": "Tree ID: 205360\nCommon Name: sugar maple\nPlant Nickname: 130 sugar maple\nTag: 130\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1034 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n586\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n564\n2020-02-17\n2026-11-20\n\n\nColored leaves\n538\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n538\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n537\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n537\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n524\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n511\n2020-02-17\n2025-11-27\n\n\nFruits\n504\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n504\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n493\n2020-02-17\n2026-11-20\n\n\nEarly season leaf expansion\n41\n2026-02-19\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205360.html#location-map",
@@ -1089,7 +1089,7 @@
     "href": "generated/tree_205360.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1034 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1034 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205360.html#observation-summary",
@@ -1243,7 +1243,7 @@
     "href": "generated/tree_204866.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204866\nCommon Name: northern red oak\nPlant Nickname: 109 red oak\nTag: 109\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 879 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n555\n2020-02-17\n2026-11-22\n\n\nColored leaves\n537\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n529\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n520\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n518\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n509\n2020-02-17\n2026-11-22\n\n\nFruits\n508\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n507\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n506\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n471\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n58\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 204866\nCommon Name: northern red oak\nPlant Nickname: 109 red oak\nTag: 109\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 879 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n555\n2020-02-17\n2026-11-22\n\n\nColored leaves\n537\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n529\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n520\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n518\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n509\n2020-02-17\n2026-11-22\n\n\nFruits\n508\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n507\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n506\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n471\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n58\n2026-02-16\n2026-11-22"
   },
   {
     "objectID": "generated/tree_204866.html#location-map",
@@ -1257,7 +1257,7 @@
     "href": "generated/tree_204866.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 879 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 879 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204866.html#observation-summary",
@@ -1271,7 +1271,7 @@
     "href": "generated/tree_204864.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204864\nCommon Name: northern red oak\nPlant Nickname: 107 red oak\nTag: 107\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 832 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n546\n2020-02-17\n2026-11-22\n\n\nColored leaves\n526\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n519\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n511\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n507\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n507\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n503\n2020-02-17\n2026-11-22\n\n\nFruits\n497\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n496\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n495\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n461\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n61\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 204864\nCommon Name: northern red oak\nPlant Nickname: 107 red oak\nTag: 107\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 832 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n546\n2020-02-17\n2026-11-22\n\n\nColored leaves\n526\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n519\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n511\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n507\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n507\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n503\n2020-02-17\n2026-11-22\n\n\nFruits\n497\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n496\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n495\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n461\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n61\n2026-02-16\n2026-11-22"
   },
   {
     "objectID": "generated/tree_204864.html#location-map",
@@ -1285,7 +1285,7 @@
     "href": "generated/tree_204864.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 832 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 832 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204864.html#observation-summary",
@@ -1327,7 +1327,7 @@
     "href": "generated/tree_204860.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204860\nCommon Name: northern red oak\nPlant Nickname: 103 red oak\nTag: 103\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 980 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n613\n2020-02-17\n2026-11-22\n\n\nColored leaves\n605\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n596\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n595\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n562\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n559\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n559\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n558\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n557\n2020-02-17\n2026-11-22\n\n\nFruits\n555\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n523\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n38\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 204860\nCommon Name: northern red oak\nPlant Nickname: 103 red oak\nTag: 103\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 980 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n613\n2020-02-17\n2026-11-22\n\n\nColored leaves\n605\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n596\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n595\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n562\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n559\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n559\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n558\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n557\n2020-02-17\n2026-11-22\n\n\nFruits\n555\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n523\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n38\n2026-02-16\n2026-11-22"
   },
   {
     "objectID": "generated/tree_204860.html#location-map",
@@ -1341,7 +1341,7 @@
     "href": "generated/tree_204860.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 980 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 980 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204860.html#observation-summary",
@@ -1355,7 +1355,7 @@
     "href": "generated/tree_204858.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204858\nCommon Name: northern red oak\nPlant Nickname: 101 red oak\nTag: 101\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1478 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n885\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n851\n2020-02-17\n2026-11-22\n\n\nColored leaves\n847\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n832\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n801\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n786\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n782\n2020-02-17\n2026-11-22\n\n\nFruits\n773\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n769\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n766\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n740\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n65\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 204858\nCommon Name: northern red oak\nPlant Nickname: 101 red oak\nTag: 101\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1480 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n886\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n852\n2020-02-17\n2026-11-28\n\n\nColored leaves\n848\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n833\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n801\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n787\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n782\n2020-02-17\n2026-11-22\n\n\nFruits\n773\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n769\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n766\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n740\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n66\n2026-02-16\n2026-11-28"
   },
   {
     "objectID": "generated/tree_204858.html#location-map",
@@ -1369,14 +1369,14 @@
     "href": "generated/tree_204858.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1478 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1480 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204858.html#observation-summary",
     "href": "generated/tree_204858.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n885\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n851\n2020-02-17\n2026-11-22\n\n\nColored leaves\n847\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n832\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n801\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n786\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n782\n2020-02-17\n2026-11-22\n\n\nFruits\n773\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n769\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n766\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n740\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n65\n2026-02-16\n2026-11-22"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n886\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n852\n2020-02-17\n2026-11-28\n\n\nColored leaves\n848\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n833\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n801\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n787\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n782\n2020-02-17\n2026-11-22\n\n\nFruits\n773\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n769\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n766\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n740\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n66\n2026-02-16\n2026-11-28"
   },
   {
     "objectID": "generated/student_2026.2_86700.html",
@@ -1425,14 +1425,14 @@
     "href": "generated/student_2026.2_86590.html",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 262\nWeeks credited: 3 of 10\nObservation grade: 30%\nMedian submission delay (days): 0.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 304\nWeeks credited: 3 of 10\nObservation grade: 30%\nMedian submission delay (days): 0.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
   },
   {
     "objectID": "generated/student_2026.2_86590.html#nnid-86590",
     "href": "generated/student_2026.2_86590.html#nnid-86590",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 262\nWeeks credited: 3 of 10\nObservation grade: 30%\nMedian submission delay (days): 0.0"
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 304\nWeeks credited: 3 of 10\nObservation grade: 30%\nMedian submission delay (days): 0.0"
   },
   {
     "objectID": "generated/student_2026.2_86590.html#observations-by-plant",
@@ -2202,14 +2202,14 @@
     "href": "generated/semester_2026.2.html",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 17220 total observations this semester.\nNumber of observers: 78\nTotal observations: 17220\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 17262 total observations this semester.\nNumber of observers: 78\nTotal observations: 17262\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#semester-2026.2",
     "href": "generated/semester_2026.2.html#semester-2026.2",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 17220 total observations this semester.\nNumber of observers: 78\nTotal observations: 17220\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 17262 total observations this semester.\nNumber of observers: 78\nTotal observations: 17262\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#observer-overview",
@@ -2496,7 +2496,7 @@
     "href": "index.html",
     "title": "Phenology Observations at the University at Buffalo",
     "section": "",
-    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-11-29 00:05:01.73288."
+    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-11-30 00:05:01.097569."
   },
   {
     "objectID": "index.html#observations-by-species",
@@ -3686,7 +3686,7 @@
     "href": "generated/tree_204861.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204861\nCommon Name: northern red oak\nPlant Nickname: 104 red oak\nTag: 104\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1025 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n674\n2020-02-17\n2026-11-24\n\n\nColored leaves\n657\n2020-02-17\n2026-11-24\n\n\nFalling leaves\n656\n2020-02-17\n2026-11-24\n\n\nRecent fruit or seed drop\n636\n2020-02-17\n2026-11-24\n\n\nBreaking leaf buds\n634\n2020-02-17\n2026-11-24\n\n\nFlowers or flower buds\n621\n2020-02-17\n2026-11-24\n\n\nOpen flowers\n620\n2020-02-17\n2026-11-24\n\n\nFruits\n616\n2020-02-17\n2026-11-24\n\n\nRipe fruits\n607\n2020-02-17\n2026-11-24\n\n\nPollen release (flowers)\n599\n2020-02-17\n2026-11-24\n\n\nIncreasing leaf size\n575\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n46\n2026-02-16\n2026-11-24"
+    "text": "Tree ID: 204861\nCommon Name: northern red oak\nPlant Nickname: 104 red oak\nTag: 104\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1025 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n674\n2020-02-17\n2026-11-24\n\n\nColored leaves\n657\n2020-02-17\n2026-11-24\n\n\nFalling leaves\n656\n2020-02-17\n2026-11-24\n\n\nRecent fruit or seed drop\n636\n2020-02-17\n2026-11-24\n\n\nBreaking leaf buds\n634\n2020-02-17\n2026-11-24\n\n\nFlowers or flower buds\n621\n2020-02-17\n2026-11-24\n\n\nOpen flowers\n620\n2020-02-17\n2026-11-24\n\n\nFruits\n616\n2020-02-17\n2026-11-24\n\n\nRipe fruits\n607\n2020-02-17\n2026-11-24\n\n\nPollen release (flowers)\n599\n2020-02-17\n2026-11-24\n\n\nIncreasing leaf size\n575\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n46\n2026-02-16\n2026-11-24"
   },
   {
     "objectID": "generated/tree_204861.html#location-map",
@@ -3700,7 +3700,7 @@
     "href": "generated/tree_204861.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1025 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1025 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204861.html#observation-summary",
@@ -3714,7 +3714,7 @@
     "href": "generated/tree_204863.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 204863\nCommon Name: northern red oak\nPlant Nickname: 106 red oak\nTag: 106\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 836 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n569\n2020-02-17\n2026-11-24\n\n\nColored leaves\n551\n2020-02-17\n2026-11-24\n\n\nFalling leaves\n544\n2020-02-17\n2026-11-24\n\n\nRecent fruit or seed drop\n539\n2020-02-17\n2026-11-24\n\n\nBreaking leaf buds\n529\n2020-02-17\n2026-11-24\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-11-24\n\n\nFruits\n518\n2020-02-17\n2026-11-24\n\n\nOpen flowers\n515\n2020-02-17\n2026-11-24\n\n\nRipe fruits\n511\n2020-02-17\n2026-11-24\n\n\nPollen release (flowers)\n494\n2020-02-17\n2026-11-24\n\n\nIncreasing leaf size\n479\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-16\n2026-11-24"
+    "text": "Tree ID: 204863\nCommon Name: northern red oak\nPlant Nickname: 106 red oak\nTag: 106\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 836 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n569\n2020-02-17\n2026-11-24\n\n\nColored leaves\n551\n2020-02-17\n2026-11-24\n\n\nFalling leaves\n544\n2020-02-17\n2026-11-24\n\n\nRecent fruit or seed drop\n539\n2020-02-17\n2026-11-24\n\n\nBreaking leaf buds\n529\n2020-02-17\n2026-11-24\n\n\nFlowers or flower buds\n518\n2020-02-17\n2026-11-24\n\n\nFruits\n518\n2020-02-17\n2026-11-24\n\n\nOpen flowers\n515\n2020-02-17\n2026-11-24\n\n\nRipe fruits\n511\n2020-02-17\n2026-11-24\n\n\nPollen release (flowers)\n494\n2020-02-17\n2026-11-24\n\n\nIncreasing leaf size\n479\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-16\n2026-11-24"
   },
   {
     "objectID": "generated/tree_204863.html#location-map",
@@ -3728,7 +3728,7 @@
     "href": "generated/tree_204863.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6030 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 836 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 6032 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 836 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_204863.html#observation-summary",
@@ -3938,7 +3938,7 @@
     "href": "generated/tree_205361.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205361\nCommon Name: sugar maple\nPlant Nickname: 131 sugar maple\nTag: 131\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n624\n2020-02-17\n2026-11-20\n\n\nColored leaves\n607\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n604\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n591\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n563\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n563\n2020-02-17\n2026-11-20\n\n\nFruits\n561\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n557\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n553\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n553\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n506\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n63\n2026-02-19\n2026-11-20"
+    "text": "Tree ID: 205361\nCommon Name: sugar maple\nPlant Nickname: 131 sugar maple\nTag: 131\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n624\n2020-02-17\n2026-11-20\n\n\nColored leaves\n607\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n604\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n591\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n563\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n563\n2020-02-17\n2026-11-20\n\n\nFruits\n561\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n557\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n553\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n553\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n506\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n63\n2026-02-19\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205361.html#location-map",
@@ -3952,7 +3952,7 @@
     "href": "generated/tree_205361.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205361.html#observation-summary",
@@ -3966,7 +3966,7 @@
     "href": "generated/tree_205364.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205364\nCommon Name: sugar maple\nPlant Nickname: 133 sugar maple\nTag: 133\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 949 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n531\n2020-02-17\n2026-11-18\n\n\nColored leaves\n504\n2020-02-17\n2026-11-18\n\n\nFalling leaves\n498\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n497\n2020-02-17\n2026-11-18\n\n\nBreaking leaf buds\n480\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n470\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n470\n2020-02-17\n2026-11-18\n\n\nPollen release (flowers)\n462\n2020-02-17\n2026-11-18\n\n\nFruits\n460\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n460\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n429\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n50\n2026-02-19\n2026-11-18"
+    "text": "Tree ID: 205364\nCommon Name: sugar maple\nPlant Nickname: 133 sugar maple\nTag: 133\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 949 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n531\n2020-02-17\n2026-11-18\n\n\nColored leaves\n504\n2020-02-17\n2026-11-18\n\n\nFalling leaves\n498\n2020-02-17\n2026-11-18\n\n\nRecent fruit or seed drop\n497\n2020-02-17\n2026-11-18\n\n\nBreaking leaf buds\n480\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n470\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n470\n2020-02-17\n2026-11-18\n\n\nPollen release (flowers)\n462\n2020-02-17\n2026-11-18\n\n\nFruits\n460\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n460\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n429\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n50\n2026-02-19\n2026-11-18"
   },
   {
     "objectID": "generated/tree_205364.html#location-map",
@@ -3980,7 +3980,7 @@
     "href": "generated/tree_205364.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 949 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 949 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205364.html#observation-summary",
@@ -3994,7 +3994,7 @@
     "href": "generated/tree_205366.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205366\nCommon Name: sugar maple\nPlant Nickname: 135 sugar maple\nTag: 135\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 756 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n483\n2020-02-17\n2026-11-20\n\n\nColored leaves\n469\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n462\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n441\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n439\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n428\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n428\n2020-02-17\n2026-11-20\n\n\nFruits\n417\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n417\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n414\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n403\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n37\n2026-02-21\n2026-11-20"
+    "text": "Tree ID: 205366\nCommon Name: sugar maple\nPlant Nickname: 135 sugar maple\nTag: 135\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 756 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n483\n2020-02-17\n2026-11-20\n\n\nColored leaves\n469\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n462\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n441\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n439\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n428\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n428\n2020-02-17\n2026-11-20\n\n\nFruits\n417\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n417\n2020-02-17\n2026-11-20\n\n\nPollen release (flowers)\n414\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n403\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n37\n2026-02-21\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205366.html#location-map",
@@ -4008,7 +4008,7 @@
     "href": "generated/tree_205366.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 756 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 756 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205366.html#observation-summary",
@@ -4022,7 +4022,7 @@
     "href": "generated/tree_205368.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205368\nCommon Name: sugar maple\nPlant Nickname: 137 sugar maple\nTag: 137\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1000 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n599\n2020-02-17\n2026-11-12\n\n\nColored leaves\n590\n2020-02-17\n2026-11-12\n\n\nFalling leaves\n588\n2020-02-17\n2026-11-12\n\n\nRecent fruit or seed drop\n583\n2020-02-17\n2026-11-12\n\n\nBreaking leaf buds\n561\n2020-02-17\n2026-11-12\n\n\nFruits\n558\n2020-02-17\n2026-11-12\n\n\nRipe fruits\n557\n2020-02-17\n2026-11-12\n\n\nFlowers or flower buds\n551\n2020-02-17\n2026-11-12\n\n\nOpen flowers\n551\n2020-02-17\n2026-11-12\n\n\nPollen release (flowers)\n546\n2020-02-17\n2026-11-12\n\n\nIncreasing leaf size\n521\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n38\n2026-02-16\n2026-11-12"
+    "text": "Tree ID: 205368\nCommon Name: sugar maple\nPlant Nickname: 137 sugar maple\nTag: 137\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n600\n2020-02-17\n2026-11-28\n\n\nColored leaves\n591\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n589\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n584\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n562\n2020-02-17\n2026-11-28\n\n\nFruits\n559\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n558\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n552\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n552\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n547\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n521\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n39\n2026-02-16\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205368.html#location-map",
@@ -4036,21 +4036,21 @@
     "href": "generated/tree_205368.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9303 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1000 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 9306 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205368.html#observation-summary",
     "href": "generated/tree_205368.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n599\n2020-02-17\n2026-11-12\n\n\nColored leaves\n590\n2020-02-17\n2026-11-12\n\n\nFalling leaves\n588\n2020-02-17\n2026-11-12\n\n\nRecent fruit or seed drop\n583\n2020-02-17\n2026-11-12\n\n\nBreaking leaf buds\n561\n2020-02-17\n2026-11-12\n\n\nFruits\n558\n2020-02-17\n2026-11-12\n\n\nRipe fruits\n557\n2020-02-17\n2026-11-12\n\n\nFlowers or flower buds\n551\n2020-02-17\n2026-11-12\n\n\nOpen flowers\n551\n2020-02-17\n2026-11-12\n\n\nPollen release (flowers)\n546\n2020-02-17\n2026-11-12\n\n\nIncreasing leaf size\n521\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n38\n2026-02-16\n2026-11-12"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n600\n2020-02-17\n2026-11-28\n\n\nColored leaves\n591\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n589\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n584\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n562\n2020-02-17\n2026-11-28\n\n\nFruits\n559\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n558\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n552\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n552\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n547\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n521\n2020-02-17\n2025-12-07\n\n\nEarly season leaf expansion\n39\n2026-02-16\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205370.html",
     "href": "generated/tree_205370.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205370\nCommon Name: staghorn sumac\nPlant Nickname: 139 staghorn sumac\nTag: 139\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 830 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n475\n2020-02-17\n2026-11-20\n\n\nColored leaves\n466\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n464\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n444\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n428\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n425\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n425\n2020-02-17\n2026-11-20\n\n\nFruits\n423\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n421\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
+    "text": "Tree ID: 205370\nCommon Name: staghorn sumac\nPlant Nickname: 139 staghorn sumac\nTag: 139\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n475\n2020-02-17\n2026-11-20\n\n\nColored leaves\n467\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n465\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n445\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n428\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n426\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n426\n2020-02-17\n2026-11-28\n\n\nFruits\n424\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n422\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205370.html#location-map",
@@ -4064,21 +4064,21 @@
     "href": "generated/tree_205370.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 830 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205370.html#observation-summary",
     "href": "generated/tree_205370.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n475\n2020-02-17\n2026-11-20\n\n\nColored leaves\n466\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n464\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n444\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n428\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n425\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n425\n2020-02-17\n2026-11-20\n\n\nFruits\n423\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n421\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n475\n2020-02-17\n2026-11-20\n\n\nColored leaves\n467\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n465\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n445\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n428\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n426\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n426\n2020-02-17\n2026-11-28\n\n\nFruits\n424\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n422\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n39\n2026-02-21\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205372.html",
     "href": "generated/tree_205372.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205372\nCommon Name: staghorn sumac\nPlant Nickname: 141 staghorn sumac\nTag: 141\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 687 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n415\n2020-02-17\n2026-11-20\n\n\nColored leaves\n410\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n405\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n391\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n384\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n381\n2020-02-17\n2026-11-20\n\n\nFruits\n379\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n377\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n374\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n349\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n33\n2026-02-20\n2026-11-20"
+    "text": "Tree ID: 205372\nCommon Name: staghorn sumac\nPlant Nickname: 141 staghorn sumac\nTag: 141\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 687 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n415\n2020-02-17\n2026-11-20\n\n\nColored leaves\n410\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n405\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n391\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n384\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n381\n2020-02-17\n2026-11-20\n\n\nFruits\n379\n2020-02-17\n2026-11-20\n\n\nOpen flowers\n377\n2020-02-17\n2026-11-20\n\n\nRipe fruits\n374\n2020-02-17\n2026-11-20\n\n\nIncreasing leaf size\n349\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n33\n2026-02-20\n2026-11-20"
   },
   {
     "objectID": "generated/tree_205372.html#location-map",
@@ -4092,7 +4092,7 @@
     "href": "generated/tree_205372.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 687 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 687 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205372.html#observation-summary",
@@ -4106,7 +4106,7 @@
     "href": "generated/tree_205374.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205374\nCommon Name: staghorn sumac\nPlant Nickname: 143 staghorn sumac\nTag: 143\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n561\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n529\n2020-02-17\n2026-11-20\n\n\nColored leaves\n527\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n526\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n516\n2020-02-17\n2026-10-31\n\n\nOpen flowers\n515\n2020-02-17\n2026-10-31\n\n\nBreaking leaf buds\n511\n2020-02-17\n2026-10-31\n\n\nFruits\n483\n2020-02-17\n2026-10-31\n\n\nRipe fruits\n483\n2020-02-17\n2026-10-31\n\n\nIncreasing leaf size\n468\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n47\n2026-02-17\n2026-10-31"
+    "text": "Tree ID: 205374\nCommon Name: staghorn sumac\nPlant Nickname: 143 staghorn sumac\nTag: 143\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n561\n2020-02-17\n2026-11-20\n\n\nFalling leaves\n529\n2020-02-17\n2026-11-20\n\n\nColored leaves\n527\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n526\n2020-02-17\n2026-11-20\n\n\nFlowers or flower buds\n516\n2020-02-17\n2026-10-31\n\n\nOpen flowers\n515\n2020-02-17\n2026-10-31\n\n\nBreaking leaf buds\n511\n2020-02-17\n2026-10-31\n\n\nFruits\n483\n2020-02-17\n2026-10-31\n\n\nRipe fruits\n483\n2020-02-17\n2026-10-31\n\n\nIncreasing leaf size\n468\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n47\n2026-02-17\n2026-10-31"
   },
   {
     "objectID": "generated/tree_205374.html#location-map",
@@ -4120,7 +4120,7 @@
     "href": "generated/tree_205374.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1002 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205374.html#observation-summary",
@@ -4134,7 +4134,7 @@
     "href": "generated/tree_205376.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205376\nCommon Name: staghorn sumac\nPlant Nickname: 145 staghorn sumac\nTag: 145\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1029 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nFalling leaves\n534\n2020-02-17\n2026-11-20\n\n\nLeaves\n533\n2020-02-17\n2026-11-20\n\n\nColored leaves\n532\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n515\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n513\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n510\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n509\n2020-02-17\n2026-11-18\n\n\nFruits\n505\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n504\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n467\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n46\n2026-02-17\n2026-11-18"
+    "text": "Tree ID: 205376\nCommon Name: staghorn sumac\nPlant Nickname: 145 staghorn sumac\nTag: 145\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1029 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nFalling leaves\n534\n2020-02-17\n2026-11-20\n\n\nLeaves\n533\n2020-02-17\n2026-11-20\n\n\nColored leaves\n532\n2020-02-17\n2026-11-20\n\n\nRecent fruit or seed drop\n515\n2020-02-17\n2026-11-20\n\n\nBreaking leaf buds\n513\n2020-02-17\n2026-11-18\n\n\nOpen flowers\n510\n2020-02-17\n2026-11-18\n\n\nFlowers or flower buds\n509\n2020-02-17\n2026-11-18\n\n\nFruits\n505\n2020-02-17\n2026-11-18\n\n\nRipe fruits\n504\n2020-02-17\n2026-11-18\n\n\nIncreasing leaf size\n467\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n46\n2026-02-17\n2026-11-18"
   },
   {
     "objectID": "generated/tree_205376.html#location-map",
@@ -4148,7 +4148,7 @@
     "href": "generated/tree_205376.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7116 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1029 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7119 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1029 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205376.html#observation-summary",
