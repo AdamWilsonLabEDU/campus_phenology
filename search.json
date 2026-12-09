@@ -4,7 +4,7 @@
     "href": "semesters.html",
     "title": "Semester Data",
     "section": "",
-    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n80\n20008\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
+    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n80\n20218\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
   },
   {
     "objectID": "generated/tree_205575.html",
@@ -67,7 +67,7 @@
     "href": "generated/tree_205571.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205571\nCommon Name: maidenhair tree\nPlant Nickname: 194 Ginkgo\nTag: 194\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8473 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1052 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n511\n2020-02-17\n2026-10-29\n\n\nColored leaves\n509\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n508\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n504\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n499\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n486\n2020-02-17\n2026-10-29\n\n\nFruits\n485\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n485\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n484\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n452\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n44\n2026-02-19\n2026-10-29"
+    "text": "Tree ID: 205571\nCommon Name: maidenhair tree\nPlant Nickname: 194 Ginkgo\nTag: 194\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8473 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1052 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n516\n2020-02-17\n2026-12-03\n\n\nColored leaves\n514\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n513\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n509\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n504\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n491\n2020-02-17\n2026-12-03\n\n\nFruits\n490\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n490\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n489\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n452\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n49\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205571.html#location-map",
@@ -88,7 +88,7 @@
     "href": "generated/tree_205571.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n511\n2020-02-17\n2026-10-29\n\n\nColored leaves\n509\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n508\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n504\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n499\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n486\n2020-02-17\n2026-10-29\n\n\nFruits\n485\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n485\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n484\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n452\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n44\n2026-02-19\n2026-10-29"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n516\n2020-02-17\n2026-12-03\n\n\nColored leaves\n514\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n513\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n509\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n504\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n491\n2020-02-17\n2026-12-03\n\n\nFruits\n490\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n490\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n489\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n452\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n49\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205569.html",
@@ -347,7 +347,7 @@
     "href": "generated/tree_205551.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205551\nCommon Name: river birch\nPlant Nickname: 174 river birch\nTag: 174\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8582 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1017 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n512\n2020-02-17\n2026-10-29\n\n\nColored leaves\n506\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n502\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n502\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n501\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n487\n2020-02-17\n2026-10-29\n\n\nFruits\n485\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n485\n2020-02-17\n2026-10-29\n\n\nPollen release (flowers)\n485\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n483\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n457\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n42\n2026-02-19\n2026-10-29"
+    "text": "Tree ID: 205551\nCommon Name: river birch\nPlant Nickname: 174 river birch\nTag: 174\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8582 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1017 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n517\n2020-02-17\n2026-12-03\n\n\nColored leaves\n511\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n507\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n507\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n506\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n492\n2020-02-17\n2026-12-03\n\n\nFruits\n490\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n490\n2020-02-17\n2026-12-03\n\n\nPollen release (flowers)\n490\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n488\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n457\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n47\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205551.html#location-map",
@@ -368,7 +368,7 @@
     "href": "generated/tree_205551.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n512\n2020-02-17\n2026-10-29\n\n\nColored leaves\n506\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n502\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n502\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n501\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n487\n2020-02-17\n2026-10-29\n\n\nFruits\n485\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n485\n2020-02-17\n2026-10-29\n\n\nPollen release (flowers)\n485\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n483\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n457\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n42\n2026-02-19\n2026-10-29"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n517\n2020-02-17\n2026-12-03\n\n\nColored leaves\n511\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n507\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n507\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n506\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n492\n2020-02-17\n2026-12-03\n\n\nFruits\n490\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n490\n2020-02-17\n2026-12-03\n\n\nPollen release (flowers)\n490\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n488\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n457\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n47\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205549.html",
@@ -2223,14 +2223,14 @@
     "href": "generated/semester_2026.2.html",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 20008 total observations this semester.\nNumber of observers: 80\nTotal observations: 20008\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 20218 total observations this semester.\nNumber of observers: 80\nTotal observations: 20218\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#semester-2026.2",
     "href": "generated/semester_2026.2.html#semester-2026.2",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 20008 total observations this semester.\nNumber of observers: 80\nTotal observations: 20008\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 20218 total observations this semester.\nNumber of observers: 80\nTotal observations: 20218\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#observer-overview",
@@ -2517,7 +2517,7 @@
     "href": "index.html",
     "title": "Phenology Observations at the University at Buffalo",
     "section": "",
-    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-12-08 00:05:03.598504."
+    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-12-09 00:05:14.080504."
   },
   {
     "objectID": "index.html#observations-by-species",
@@ -3182,14 +3182,14 @@
     "href": "generated/student_2026.2_86318.html",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 303\nWeeks credited: 7 of 10\nObservation grade: 70%\nMedian submission delay (days): 3.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 513\nWeeks credited: 7 of 10\nObservation grade: 70%\nMedian submission delay (days): 10.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
   },
   {
     "objectID": "generated/student_2026.2_86318.html#nnid-86318",
     "href": "generated/student_2026.2_86318.html#nnid-86318",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 303\nWeeks credited: 7 of 10\nObservation grade: 70%\nMedian submission delay (days): 3.0"
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 513\nWeeks credited: 7 of 10\nObservation grade: 70%\nMedian submission delay (days): 10.0"
   },
   {
     "objectID": "generated/student_2026.2_86318.html#observations-by-plant",
@@ -4701,7 +4701,7 @@
     "href": "generated/tree_205552.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205552\nCommon Name: river birch\nPlant Nickname: 175 river birch\nTag: 175\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8582 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n508\n2020-02-17\n2026-10-29\n\n\nColored leaves\n503\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n500\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n497\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n496\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n482\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n482\n2020-02-17\n2026-10-29\n\n\nFruits\n481\n2020-02-17\n2026-10-29\n\n\nPollen release (flowers)\n481\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n478\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-19\n2026-10-29"
+    "text": "Tree ID: 205552\nCommon Name: river birch\nPlant Nickname: 175 river birch\nTag: 175\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8582 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1019 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n513\n2020-02-17\n2026-12-03\n\n\nColored leaves\n508\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n505\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n502\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n501\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n487\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n487\n2020-02-17\n2026-12-03\n\n\nFruits\n486\n2020-02-17\n2026-12-03\n\n\nPollen release (flowers)\n486\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n483\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n48\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205552.html#location-map",
@@ -4722,7 +4722,7 @@
     "href": "generated/tree_205552.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n508\n2020-02-17\n2026-10-29\n\n\nColored leaves\n503\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n500\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n497\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n496\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n482\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n482\n2020-02-17\n2026-10-29\n\n\nFruits\n481\n2020-02-17\n2026-10-29\n\n\nPollen release (flowers)\n481\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n478\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n43\n2026-02-19\n2026-10-29"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n513\n2020-02-17\n2026-12-03\n\n\nColored leaves\n508\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n505\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n502\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n501\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n487\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n487\n2020-02-17\n2026-12-03\n\n\nFruits\n486\n2020-02-17\n2026-12-03\n\n\nPollen release (flowers)\n486\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n483\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-03\n\n\nEarly season leaf expansion\n48\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205554.html",
@@ -4981,7 +4981,7 @@
     "href": "generated/tree_205572.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205572\nCommon Name: maidenhair tree\nPlant Nickname: 195 Ginkgo\nTag: 195\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8473 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1038 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nColored leaves\n501\n2020-02-17\n2026-10-29\n\n\nLeaves\n501\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n500\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n493\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n491\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n479\n2020-02-17\n2026-10-29\n\n\nFruits\n477\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n477\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n475\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n445\n2020-02-17\n2025-11-24\n\n\nEarly season leaf expansion\n42\n2026-02-19\n2026-10-29"
+    "text": "Tree ID: 205572\nCommon Name: maidenhair tree\nPlant Nickname: 195 Ginkgo\nTag: 195\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 8473 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1038 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nColored leaves\n506\n2020-02-17\n2026-12-03\n\n\nLeaves\n506\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n505\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n498\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n496\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n484\n2020-02-17\n2026-12-03\n\n\nFruits\n482\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n482\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n480\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n445\n2020-02-17\n2025-11-24\n\n\nEarly season leaf expansion\n47\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205572.html#location-map",
@@ -5002,7 +5002,7 @@
     "href": "generated/tree_205572.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nColored leaves\n501\n2020-02-17\n2026-10-29\n\n\nLeaves\n501\n2020-02-17\n2026-10-29\n\n\nFalling leaves\n500\n2020-02-17\n2026-10-29\n\n\nRecent fruit or seed drop\n493\n2020-02-17\n2026-10-29\n\n\nBreaking leaf buds\n491\n2020-02-17\n2026-10-29\n\n\nFlowers or flower buds\n479\n2020-02-17\n2026-10-29\n\n\nFruits\n477\n2020-02-17\n2026-10-29\n\n\nRipe fruits\n477\n2020-02-17\n2026-10-29\n\n\nOpen flowers\n475\n2020-02-17\n2026-10-29\n\n\nIncreasing leaf size\n445\n2020-02-17\n2025-11-24\n\n\nEarly season leaf expansion\n42\n2026-02-19\n2026-10-29"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nColored leaves\n506\n2020-02-17\n2026-12-03\n\n\nLeaves\n506\n2020-02-17\n2026-12-03\n\n\nFalling leaves\n505\n2020-02-17\n2026-12-03\n\n\nRecent fruit or seed drop\n498\n2020-02-17\n2026-12-03\n\n\nBreaking leaf buds\n496\n2020-02-17\n2026-12-03\n\n\nFlowers or flower buds\n484\n2020-02-17\n2026-12-03\n\n\nFruits\n482\n2020-02-17\n2026-12-03\n\n\nRipe fruits\n482\n2020-02-17\n2026-12-03\n\n\nOpen flowers\n480\n2020-02-17\n2026-12-03\n\n\nIncreasing leaf size\n445\n2020-02-17\n2025-11-24\n\n\nEarly season leaf expansion\n47\n2026-02-19\n2026-12-03"
   },
   {
     "objectID": "generated/tree_205574.html",
