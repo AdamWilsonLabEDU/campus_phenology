@@ -4,7 +4,7 @@
     "href": "semesters.html",
     "title": "Semester Data",
     "section": "",
-    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n80\n20218\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
+    "text": "This page lists all semesters with available observation data.\n\n\n\nSemester\nStatus\nObservers\nObservations\nPage\nData\nObserverData\n\n\n\n\nFall 2026\nIn progress\n80\n20262\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2026\nComplete\n99\n24296\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2025\nComplete\n105\n27683\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2025\nComplete\n116\n35688\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2024\nComplete\n148\n39713\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2024\nComplete\n159\n46727\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2023\nComplete\n162\n36549\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2023\nComplete\n165\n50443\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2022\nComplete\n175\n55879\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2022\nComplete\n171\n51689\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2021\nComplete\n169\n49446\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2021\nComplete\n73\n19362\nView\nObservations CSV\nObserver summary CSV\n\n\nFall 2020\nComplete\n82\n24272\nView\nObservations CSV\nObserver summary CSV\n\n\nSpring 2020\nComplete\n165\n19776\nView\nObservations CSV\nObserver summary CSV"
   },
   {
     "objectID": "generated/tree_205575.html",
@@ -151,7 +151,7 @@
     "href": "generated/tree_205565.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205565\nCommon Name: paper birch\nPlant Nickname: 188 paper birch\nTag: 188\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 951 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n533\n2020-02-17\n2026-12-01\n\n\nColored leaves\n511\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n504\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n500\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n477\n2020-02-17\n2026-12-01\n\n\nRecent fruit or seed drop\n477\n2020-02-19\n2026-12-01\n\n\nOpen flowers\n473\n2020-02-17\n2026-12-01\n\n\nFruits\n460\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n457\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n455\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n454\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n51\n2026-02-20\n2026-12-01"
+    "text": "Tree ID: 205565\nCommon Name: paper birch\nPlant Nickname: 188 paper birch\nTag: 188\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 953 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n534\n2020-02-17\n2026-12-09\n\n\nColored leaves\n512\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n505\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n501\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n478\n2020-02-17\n2026-12-09\n\n\nRecent fruit or seed drop\n478\n2020-02-19\n2026-12-09\n\n\nOpen flowers\n474\n2020-02-17\n2026-12-09\n\n\nFruits\n461\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n458\n2020-02-17\n2026-12-09\n\n\nIncreasing leaf size\n455\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n455\n2020-02-19\n2026-12-09\n\n\nEarly season leaf expansion\n52\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205565.html#location-map",
@@ -165,21 +165,21 @@
     "href": "generated/tree_205565.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 951 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 953 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205565.html#observation-summary",
     "href": "generated/tree_205565.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n533\n2020-02-17\n2026-12-01\n\n\nColored leaves\n511\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n504\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n500\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n477\n2020-02-17\n2026-12-01\n\n\nRecent fruit or seed drop\n477\n2020-02-19\n2026-12-01\n\n\nOpen flowers\n473\n2020-02-17\n2026-12-01\n\n\nFruits\n460\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n457\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n455\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n454\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n51\n2026-02-20\n2026-12-01"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n534\n2020-02-17\n2026-12-09\n\n\nColored leaves\n512\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n505\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n501\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n478\n2020-02-17\n2026-12-09\n\n\nRecent fruit or seed drop\n478\n2020-02-19\n2026-12-09\n\n\nOpen flowers\n474\n2020-02-17\n2026-12-09\n\n\nFruits\n461\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n458\n2020-02-17\n2026-12-09\n\n\nIncreasing leaf size\n455\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n455\n2020-02-19\n2026-12-09\n\n\nEarly season leaf expansion\n52\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205563.html",
     "href": "generated/tree_205563.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205563\nCommon Name: paper birch\nPlant Nickname: 186 paper birch\nTag: 186\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 880 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n472\n2020-02-17\n2026-11-22\n\n\nColored leaves\n454\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n449\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n435\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n431\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n427\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n426\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n418\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n418\n2020-02-17\n2026-11-22\n\n\nFruits\n417\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n404\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n31\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 205563\nCommon Name: paper birch\nPlant Nickname: 186 paper birch\nTag: 186\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 880 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n472\n2020-02-17\n2026-11-22\n\n\nColored leaves\n454\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n449\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n435\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n431\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n427\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n426\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n418\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n418\n2020-02-17\n2026-11-22\n\n\nFruits\n417\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n404\n2020-02-17\n2025-12-05\n\n\nEarly season leaf expansion\n31\n2026-02-16\n2026-11-22"
   },
   {
     "objectID": "generated/tree_205563.html#location-map",
@@ -193,7 +193,7 @@
     "href": "generated/tree_205563.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 880 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 880 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205563.html#observation-summary",
@@ -207,7 +207,7 @@
     "href": "generated/tree_205561.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205561\nCommon Name: paper birch\nPlant Nickname: 184 paper birch\nTag: 184\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 635 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n362\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n342\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n340\n2020-02-17\n2026-11-28\n\n\nColored leaves\n339\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n339\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n336\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n336\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n321\n2020-02-17\n2025-04-30\n\n\nPollen release (flowers)\n317\n2020-02-17\n2026-11-28\n\n\nFruits\n316\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n316\n2020-02-17\n2026-11-28\n\n\nEarly season leaf expansion\n16\n2026-02-19\n2026-11-28"
+    "text": "Tree ID: 205561\nCommon Name: paper birch\nPlant Nickname: 184 paper birch\nTag: 184\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 635 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n362\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n342\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n340\n2020-02-17\n2026-11-28\n\n\nColored leaves\n339\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n339\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n336\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n336\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n321\n2020-02-17\n2025-04-30\n\n\nPollen release (flowers)\n317\n2020-02-17\n2026-11-28\n\n\nFruits\n316\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n316\n2020-02-17\n2026-11-28\n\n\nEarly season leaf expansion\n16\n2026-02-19\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205561.html#location-map",
@@ -221,7 +221,7 @@
     "href": "generated/tree_205561.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 635 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 635 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205561.html#observation-summary",
@@ -235,7 +235,7 @@
     "href": "generated/tree_205559.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205559\nCommon Name: paper birch\nPlant Nickname: 182 paper birch\nTag: 182\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 787 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n426\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n424\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n415\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n410\n2020-02-17\n2026-10-07\n\n\nFruits\n397\n2020-02-17\n2026-10-07\n\n\nColored leaves\n396\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n394\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n392\n2020-02-17\n2025-11-10\n\n\nRecent fruit or seed drop\n389\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n388\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n387\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n25\n2026-02-20\n2026-10-07"
+    "text": "Tree ID: 205559\nCommon Name: paper birch\nPlant Nickname: 182 paper birch\nTag: 182\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 787 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n426\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n424\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n415\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n410\n2020-02-17\n2026-10-07\n\n\nFruits\n397\n2020-02-17\n2026-10-07\n\n\nColored leaves\n396\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n394\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n392\n2020-02-17\n2025-11-10\n\n\nRecent fruit or seed drop\n389\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n388\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n387\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n25\n2026-02-20\n2026-10-07"
   },
   {
     "objectID": "generated/tree_205559.html#location-map",
@@ -249,7 +249,7 @@
     "href": "generated/tree_205559.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 787 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 787 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205559.html#observation-summary",
@@ -263,7 +263,7 @@
     "href": "generated/tree_205557.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205557\nCommon Name: paper birch\nPlant Nickname: 180 paper birch\nTag: 180\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 713 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n390\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n372\n2020-02-17\n2025-09-16\n\n\nFlowers or flower buds\n367\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n366\n2020-02-17\n2026-02-26\n\n\nBreaking leaf buds\n362\n2020-02-17\n2026-02-26\n\n\nColored leaves\n354\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n353\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n352\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n344\n2020-02-17\n2026-02-26\n\n\nFruits\n341\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n338\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
+    "text": "Tree ID: 205557\nCommon Name: paper birch\nPlant Nickname: 180 paper birch\nTag: 180\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 713 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n390\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n372\n2020-02-17\n2025-09-16\n\n\nFlowers or flower buds\n367\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n366\n2020-02-17\n2026-02-26\n\n\nBreaking leaf buds\n362\n2020-02-17\n2026-02-26\n\n\nColored leaves\n354\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n353\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n352\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n344\n2020-02-17\n2026-02-26\n\n\nFruits\n341\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n338\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
   },
   {
     "objectID": "generated/tree_205557.html#location-map",
@@ -277,7 +277,7 @@
     "href": "generated/tree_205557.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 713 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 713 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205557.html#observation-summary",
@@ -431,7 +431,7 @@
     "href": "generated/tree_205545.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205545\nCommon Name: American basswood\nPlant Nickname: 168 American basswood\nTag: 168\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1001 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n534\n2020-02-17\n2026-12-01\n\n\nColored leaves\n512\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n505\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n501\n2020-02-19\n2026-12-01\n\n\nRecent fruit or seed drop\n484\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n478\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n476\n2020-02-17\n2026-12-01\n\n\nFruits\n466\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n465\n2020-02-17\n2026-12-01\n\n\nPollen release (flowers)\n460\n2020-02-19\n2026-12-01\n\n\nIncreasing leaf size\n454\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n51\n2026-02-20\n2026-12-01"
+    "text": "Tree ID: 205545\nCommon Name: American basswood\nPlant Nickname: 168 American basswood\nTag: 168\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1003 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n535\n2020-02-17\n2026-12-09\n\n\nColored leaves\n513\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n506\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n502\n2020-02-19\n2026-12-09\n\n\nRecent fruit or seed drop\n485\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n479\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n477\n2020-02-17\n2026-12-09\n\n\nFruits\n467\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n466\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n461\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n454\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n52\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205545.html#location-map",
@@ -445,21 +445,21 @@
     "href": "generated/tree_205545.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1001 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1003 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205545.html#observation-summary",
     "href": "generated/tree_205545.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n534\n2020-02-17\n2026-12-01\n\n\nColored leaves\n512\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n505\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n501\n2020-02-19\n2026-12-01\n\n\nRecent fruit or seed drop\n484\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n478\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n476\n2020-02-17\n2026-12-01\n\n\nFruits\n466\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n465\n2020-02-17\n2026-12-01\n\n\nPollen release (flowers)\n460\n2020-02-19\n2026-12-01\n\n\nIncreasing leaf size\n454\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n51\n2026-02-20\n2026-12-01"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n535\n2020-02-17\n2026-12-09\n\n\nColored leaves\n513\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n506\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n502\n2020-02-19\n2026-12-09\n\n\nRecent fruit or seed drop\n485\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n479\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n477\n2020-02-17\n2026-12-09\n\n\nFruits\n467\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n466\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n461\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n454\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n52\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205543.html",
     "href": "generated/tree_205543.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205543\nCommon Name: American basswood\nPlant Nickname: 166 American basswood\nTag: 166\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 646 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n342\n2020-02-17\n2026-11-10\n\n\nColored leaves\n333\n2020-02-17\n2026-11-10\n\n\nFlowers or flower buds\n333\n2020-02-17\n2026-11-10\n\n\nOpen flowers\n333\n2020-02-17\n2026-11-10\n\n\nBreaking leaf buds\n332\n2020-02-17\n2026-11-10\n\n\nFalling leaves\n332\n2020-02-17\n2026-11-10\n\n\nRecent fruit or seed drop\n332\n2020-02-17\n2026-11-10\n\n\nFruits\n323\n2020-02-17\n2026-11-10\n\n\nRipe fruits\n323\n2020-02-17\n2026-11-10\n\n\nPollen release (flowers)\n322\n2020-02-17\n2026-11-10\n\n\nIncreasing leaf size\n300\n2020-02-17\n2025-09-18\n\n\nEarly season leaf expansion\n32\n2026-02-20\n2026-11-10"
+    "text": "Tree ID: 205543\nCommon Name: American basswood\nPlant Nickname: 166 American basswood\nTag: 166\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 646 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n342\n2020-02-17\n2026-11-10\n\n\nColored leaves\n333\n2020-02-17\n2026-11-10\n\n\nFlowers or flower buds\n333\n2020-02-17\n2026-11-10\n\n\nOpen flowers\n333\n2020-02-17\n2026-11-10\n\n\nBreaking leaf buds\n332\n2020-02-17\n2026-11-10\n\n\nFalling leaves\n332\n2020-02-17\n2026-11-10\n\n\nRecent fruit or seed drop\n332\n2020-02-17\n2026-11-10\n\n\nFruits\n323\n2020-02-17\n2026-11-10\n\n\nRipe fruits\n323\n2020-02-17\n2026-11-10\n\n\nPollen release (flowers)\n322\n2020-02-17\n2026-11-10\n\n\nIncreasing leaf size\n300\n2020-02-17\n2025-09-18\n\n\nEarly season leaf expansion\n32\n2026-02-20\n2026-11-10"
   },
   {
     "objectID": "generated/tree_205543.html#location-map",
@@ -473,7 +473,7 @@
     "href": "generated/tree_205543.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 646 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 646 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205543.html#observation-summary",
@@ -487,7 +487,7 @@
     "href": "generated/tree_205541.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205541\nCommon Name: American basswood\nPlant Nickname: 164 American basswood\nTag: 164\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 632 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n354\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n343\n2020-02-17\n2026-11-28\n\n\nColored leaves\n342\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n339\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n333\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n332\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n331\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n319\n2020-02-17\n2026-11-28\n\n\nFruits\n318\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n318\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n315\n2020-02-17\n2025-04-30\n\n\nEarly season leaf expansion\n18\n2026-02-19\n2026-11-28"
+    "text": "Tree ID: 205541\nCommon Name: American basswood\nPlant Nickname: 164 American basswood\nTag: 164\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 632 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n354\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n343\n2020-02-17\n2026-11-28\n\n\nColored leaves\n342\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n339\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n333\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n332\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n331\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n319\n2020-02-17\n2026-11-28\n\n\nFruits\n318\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n318\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n315\n2020-02-17\n2025-04-30\n\n\nEarly season leaf expansion\n18\n2026-02-19\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205541.html#location-map",
@@ -501,7 +501,7 @@
     "href": "generated/tree_205541.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 632 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 632 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205541.html#observation-summary",
@@ -515,7 +515,7 @@
     "href": "generated/tree_205539.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205539\nCommon Name: American basswood\nPlant Nickname: 162 American basswood\nTag: 162\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n432\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n430\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n418\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n413\n2020-02-17\n2026-10-07\n\n\nColored leaves\n401\n2020-02-17\n2026-10-07\n\n\nFruits\n400\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n398\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-11-10\n\n\nRipe fruits\n391\n2020-02-17\n2026-10-07\n\n\nRecent fruit or seed drop\n390\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n389\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n25\n2026-02-20\n2026-10-07"
+    "text": "Tree ID: 205539\nCommon Name: American basswood\nPlant Nickname: 162 American basswood\nTag: 162\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n432\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n430\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n418\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n413\n2020-02-17\n2026-10-07\n\n\nColored leaves\n401\n2020-02-17\n2026-10-07\n\n\nFruits\n400\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n398\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n395\n2020-02-17\n2025-11-10\n\n\nRipe fruits\n391\n2020-02-17\n2026-10-07\n\n\nRecent fruit or seed drop\n390\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n389\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n25\n2026-02-20\n2026-10-07"
   },
   {
     "objectID": "generated/tree_205539.html#location-map",
@@ -529,7 +529,7 @@
     "href": "generated/tree_205539.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 831 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205539.html#observation-summary",
@@ -2223,14 +2223,14 @@
     "href": "generated/semester_2026.2.html",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 20218 total observations this semester.\nNumber of observers: 80\nTotal observations: 20218\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 20262 total observations this semester.\nNumber of observers: 80\nTotal observations: 20262\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#semester-2026.2",
     "href": "generated/semester_2026.2.html#semester-2026.2",
     "title": "Semester Overview",
     "section": "",
-    "text": "Estimated semester start date: 2026-08-24\nThere are 20218 total observations this semester.\nNumber of observers: 80\nTotal observations: 20218\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
+    "text": "Estimated semester start date: 2026-08-24\nThere are 20262 total observations this semester.\nNumber of observers: 80\nTotal observations: 20262\nDownload all observations from this semester (CSV)\nDownload observer summary CSV\nThe NNID in the table and figures below is an anonymized individual observer ID."
   },
   {
     "objectID": "generated/semester_2026.2.html#observer-overview",
@@ -2517,7 +2517,7 @@
     "href": "index.html",
     "title": "Phenology Observations at the University at Buffalo",
     "section": "",
-    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-12-09 00:05:14.080504."
+    "text": "Phenology is the study of the timing of ecological events such as leaf-out in spring, flowering in summer, and senescence in fall. These events are sensitive indicators of climate variability and change.\nThroughout the semester, students in the Earth, Environment, and Climate Lab (GEO105) at the University at Buffalo monitor trees on North Campus and upload observations to Nature’s Notebook and the USA National Phenology Network. This site summarizes those observations.\nThese data were last updated on 2026-12-10 00:05:31.512219."
   },
   {
     "objectID": "index.html#observations-by-species",
@@ -2846,14 +2846,14 @@
     "href": "generated/student_2026.2_86223.html",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 572\nWeeks credited: 8 of 10\nObservation grade: 80%\nMedian submission delay (days): 0.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 616\nWeeks credited: 8 of 10\nObservation grade: 80%\nMedian submission delay (days): 0.0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe number of observations per individual plant monitored by this student."
   },
   {
     "objectID": "generated/student_2026.2_86223.html#nnid-86223",
     "href": "generated/student_2026.2_86223.html#nnid-86223",
     "title": "Student Observations",
     "section": "",
-    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 572\nWeeks credited: 8 of 10\nObservation grade: 80%\nMedian submission delay (days): 0.0"
+    "text": "Semester: 2026.2\nEstimated semester start date: 2026-08-24\nTotal observations: 616\nWeeks credited: 8 of 10\nObservation grade: 80%\nMedian submission delay (days): 0.0"
   },
   {
     "objectID": "generated/student_2026.2_86223.html#observations-by-plant",
@@ -4365,7 +4365,7 @@
     "href": "generated/tree_205390.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205390\nCommon Name: American basswood\nPlant Nickname: 160 American basswood\nTag: 160\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 777 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n404\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-09-16\n\n\nBreaking leaf buds\n380\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n379\n2020-02-17\n2026-02-26\n\n\nFlowers or flower buds\n378\n2020-02-17\n2026-02-26\n\n\nColored leaves\n369\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n369\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n365\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n357\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n353\n2020-02-17\n2026-02-26\n\n\nFruits\n351\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
+    "text": "Tree ID: 205390\nCommon Name: American basswood\nPlant Nickname: 160 American basswood\nTag: 160\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 777 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n404\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n386\n2020-02-17\n2025-09-16\n\n\nBreaking leaf buds\n380\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n379\n2020-02-17\n2026-02-26\n\n\nFlowers or flower buds\n378\n2020-02-17\n2026-02-26\n\n\nColored leaves\n369\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n369\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n365\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n357\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n353\n2020-02-17\n2026-02-26\n\n\nFruits\n351\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
   },
   {
     "objectID": "generated/tree_205390.html#location-map",
@@ -4379,7 +4379,7 @@
     "href": "generated/tree_205390.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 777 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 777 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205390.html#observation-summary",
@@ -4505,7 +4505,7 @@
     "href": "generated/tree_205538.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205538\nCommon Name: American basswood\nPlant Nickname: 161 American basswood\nTag: 161\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 767 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n397\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n378\n2020-02-17\n2025-09-16\n\n\nFlowers or flower buds\n375\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n375\n2020-02-17\n2026-02-26\n\n\nBreaking leaf buds\n373\n2020-02-17\n2026-02-26\n\n\nColored leaves\n364\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n364\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n360\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n355\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n351\n2020-02-17\n2026-02-26\n\n\nFruits\n350\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
+    "text": "Tree ID: 205538\nCommon Name: American basswood\nPlant Nickname: 161 American basswood\nTag: 161\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 767 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n397\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n378\n2020-02-17\n2025-09-16\n\n\nFlowers or flower buds\n375\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n375\n2020-02-17\n2026-02-26\n\n\nBreaking leaf buds\n373\n2020-02-17\n2026-02-26\n\n\nColored leaves\n364\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n364\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n360\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n355\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n351\n2020-02-17\n2026-02-26\n\n\nFruits\n350\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
   },
   {
     "objectID": "generated/tree_205538.html#location-map",
@@ -4519,7 +4519,7 @@
     "href": "generated/tree_205538.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 767 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 767 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205538.html#observation-summary",
@@ -4533,7 +4533,7 @@
     "href": "generated/tree_205540.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205540\nCommon Name: American basswood\nPlant Nickname: 163 American basswood\nTag: 163\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 840 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n424\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n422\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n414\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n409\n2020-02-17\n2026-10-07\n\n\nFruits\n397\n2020-02-17\n2026-10-07\n\n\nColored leaves\n392\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n392\n2020-02-17\n2025-11-10\n\n\nFalling leaves\n390\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n387\n2020-02-17\n2026-10-07\n\n\nRecent fruit or seed drop\n385\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n384\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n24\n2026-02-20\n2026-10-07"
+    "text": "Tree ID: 205540\nCommon Name: American basswood\nPlant Nickname: 163 American basswood\nTag: 163\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 840 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n424\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n422\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n414\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n409\n2020-02-17\n2026-10-07\n\n\nFruits\n397\n2020-02-17\n2026-10-07\n\n\nColored leaves\n392\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n392\n2020-02-17\n2025-11-10\n\n\nFalling leaves\n390\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n387\n2020-02-17\n2026-10-07\n\n\nRecent fruit or seed drop\n385\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n384\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n24\n2026-02-20\n2026-10-07"
   },
   {
     "objectID": "generated/tree_205540.html#location-map",
@@ -4547,7 +4547,7 @@
     "href": "generated/tree_205540.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 840 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 840 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205540.html#observation-summary",
@@ -4561,7 +4561,7 @@
     "href": "generated/tree_205542.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205542\nCommon Name: American basswood\nPlant Nickname: 165 American basswood\nTag: 165\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 663 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n366\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n355\n2020-02-17\n2026-11-28\n\n\nColored leaves\n353\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n349\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n345\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n343\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n343\n2020-02-17\n2026-11-28\n\n\nFruits\n331\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n330\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n330\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n326\n2020-02-17\n2025-04-30\n\n\nEarly season leaf expansion\n18\n2026-02-19\n2026-11-28"
+    "text": "Tree ID: 205542\nCommon Name: American basswood\nPlant Nickname: 165 American basswood\nTag: 165\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 663 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n366\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n355\n2020-02-17\n2026-11-28\n\n\nColored leaves\n353\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n349\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n345\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n343\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n343\n2020-02-17\n2026-11-28\n\n\nFruits\n331\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n330\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n330\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n326\n2020-02-17\n2025-04-30\n\n\nEarly season leaf expansion\n18\n2026-02-19\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205542.html#location-map",
@@ -4575,7 +4575,7 @@
     "href": "generated/tree_205542.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 663 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 663 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205542.html#observation-summary",
@@ -4589,7 +4589,7 @@
     "href": "generated/tree_205544.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205544\nCommon Name: American basswood\nPlant Nickname: 167 American basswood\nTag: 167\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 628 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n332\n2020-02-17\n2026-11-10\n\n\nOpen flowers\n323\n2020-02-17\n2026-11-10\n\n\nBreaking leaf buds\n322\n2020-02-17\n2026-11-10\n\n\nFalling leaves\n322\n2020-02-17\n2026-11-10\n\n\nFlowers or flower buds\n322\n2020-02-17\n2026-11-10\n\n\nRecent fruit or seed drop\n322\n2020-02-17\n2026-11-10\n\n\nColored leaves\n321\n2020-02-17\n2026-11-10\n\n\nFruits\n313\n2020-02-17\n2026-11-10\n\n\nPollen release (flowers)\n313\n2020-02-17\n2026-11-10\n\n\nRipe fruits\n313\n2020-02-17\n2026-11-10\n\n\nIncreasing leaf size\n290\n2020-02-17\n2025-09-16\n\n\nEarly season leaf expansion\n32\n2026-02-20\n2026-11-10"
+    "text": "Tree ID: 205544\nCommon Name: American basswood\nPlant Nickname: 167 American basswood\nTag: 167\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 628 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n332\n2020-02-17\n2026-11-10\n\n\nOpen flowers\n323\n2020-02-17\n2026-11-10\n\n\nBreaking leaf buds\n322\n2020-02-17\n2026-11-10\n\n\nFalling leaves\n322\n2020-02-17\n2026-11-10\n\n\nFlowers or flower buds\n322\n2020-02-17\n2026-11-10\n\n\nRecent fruit or seed drop\n322\n2020-02-17\n2026-11-10\n\n\nColored leaves\n321\n2020-02-17\n2026-11-10\n\n\nFruits\n313\n2020-02-17\n2026-11-10\n\n\nPollen release (flowers)\n313\n2020-02-17\n2026-11-10\n\n\nRipe fruits\n313\n2020-02-17\n2026-11-10\n\n\nIncreasing leaf size\n290\n2020-02-17\n2025-09-16\n\n\nEarly season leaf expansion\n32\n2026-02-20\n2026-11-10"
   },
   {
     "objectID": "generated/tree_205544.html#location-map",
@@ -4603,7 +4603,7 @@
     "href": "generated/tree_205544.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 628 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 628 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205544.html#observation-summary",
@@ -4617,7 +4617,7 @@
     "href": "generated/tree_205546.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205546\nCommon Name: American basswood\nPlant Nickname: 169 American basswood\nTag: 169\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1005 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n543\n2020-02-17\n2026-12-01\n\n\nColored leaves\n520\n2020-02-19\n2026-12-01\n\n\nFalling leaves\n510\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n508\n2020-02-17\n2026-12-01\n\n\nRecent fruit or seed drop\n489\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n484\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n484\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n471\n2020-02-17\n2026-12-01\n\n\nFruits\n470\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n466\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n466\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n48\n2026-02-20\n2026-12-01"
+    "text": "Tree ID: 205546\nCommon Name: American basswood\nPlant Nickname: 169 American basswood\nTag: 169\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1007 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n544\n2020-02-17\n2026-12-09\n\n\nColored leaves\n521\n2020-02-19\n2026-12-09\n\n\nFalling leaves\n511\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n509\n2020-02-17\n2026-12-09\n\n\nRecent fruit or seed drop\n490\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n485\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n485\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n472\n2020-02-17\n2026-12-09\n\n\nFruits\n471\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n467\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n466\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n49\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205546.html#location-map",
@@ -4631,14 +4631,14 @@
     "href": "generated/tree_205546.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7790 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1005 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7794 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 1007 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205546.html#observation-summary",
     "href": "generated/tree_205546.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n543\n2020-02-17\n2026-12-01\n\n\nColored leaves\n520\n2020-02-19\n2026-12-01\n\n\nFalling leaves\n510\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n508\n2020-02-17\n2026-12-01\n\n\nRecent fruit or seed drop\n489\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n484\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n484\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n471\n2020-02-17\n2026-12-01\n\n\nFruits\n470\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n466\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n466\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n48\n2026-02-20\n2026-12-01"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n544\n2020-02-17\n2026-12-09\n\n\nColored leaves\n521\n2020-02-19\n2026-12-09\n\n\nFalling leaves\n511\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n509\n2020-02-17\n2026-12-09\n\n\nRecent fruit or seed drop\n490\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n485\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n485\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n472\n2020-02-17\n2026-12-09\n\n\nFruits\n471\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n467\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n466\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n49\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205548.html",
@@ -4785,7 +4785,7 @@
     "href": "generated/tree_205558.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205558\nCommon Name: paper birch\nPlant Nickname: 181 paper birch\nTag: 181\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 770 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n400\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n383\n2020-02-17\n2025-09-16\n\n\nBreaking leaf buds\n379\n2020-02-17\n2026-02-26\n\n\nFlowers or flower buds\n378\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n378\n2020-02-17\n2026-02-26\n\n\nColored leaves\n366\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n365\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n364\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n356\n2020-02-17\n2026-02-26\n\n\nFruits\n352\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n351\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
+    "text": "Tree ID: 205558\nCommon Name: paper birch\nPlant Nickname: 181 paper birch\nTag: 181\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 770 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n400\n2020-02-17\n2026-02-26\n\n\nIncreasing leaf size\n383\n2020-02-17\n2025-09-16\n\n\nBreaking leaf buds\n379\n2020-02-17\n2026-02-26\n\n\nFlowers or flower buds\n378\n2020-02-17\n2026-02-26\n\n\nOpen flowers\n378\n2020-02-17\n2026-02-26\n\n\nColored leaves\n366\n2020-02-17\n2026-02-26\n\n\nFalling leaves\n365\n2020-02-17\n2026-02-26\n\n\nRecent fruit or seed drop\n364\n2020-02-17\n2026-02-26\n\n\nPollen release (flowers)\n356\n2020-02-17\n2026-02-26\n\n\nFruits\n352\n2020-02-17\n2026-02-26\n\n\nRipe fruits\n351\n2020-02-17\n2026-02-26\n\n\nEarly season leaf expansion\n2\n2026-02-23\n2026-02-26"
   },
   {
     "objectID": "generated/tree_205558.html#location-map",
@@ -4799,7 +4799,7 @@
     "href": "generated/tree_205558.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 770 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 770 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205558.html#observation-summary",
@@ -4813,7 +4813,7 @@
     "href": "generated/tree_205560.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205560\nCommon Name: paper birch\nPlant Nickname: 183 paper birch\nTag: 183\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 772 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n424\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n420\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n411\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n406\n2020-02-17\n2026-10-07\n\n\nColored leaves\n391\n2020-02-17\n2026-10-07\n\n\nFruits\n391\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n389\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n389\n2020-02-17\n2025-11-10\n\n\nRecent fruit or seed drop\n383\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n383\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n381\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n26\n2026-02-20\n2026-10-07"
+    "text": "Tree ID: 205560\nCommon Name: paper birch\nPlant Nickname: 183 paper birch\nTag: 183\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 772 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n424\n2020-02-17\n2026-10-07\n\n\nBreaking leaf buds\n420\n2020-02-17\n2026-10-07\n\n\nFlowers or flower buds\n411\n2020-02-17\n2026-10-07\n\n\nOpen flowers\n406\n2020-02-17\n2026-10-07\n\n\nColored leaves\n391\n2020-02-17\n2026-10-07\n\n\nFruits\n391\n2020-02-17\n2026-10-07\n\n\nFalling leaves\n389\n2020-02-17\n2026-10-07\n\n\nIncreasing leaf size\n389\n2020-02-17\n2025-11-10\n\n\nRecent fruit or seed drop\n383\n2020-02-17\n2026-10-07\n\n\nRipe fruits\n383\n2020-02-17\n2026-10-07\n\n\nPollen release (flowers)\n381\n2020-02-17\n2026-10-07\n\n\nEarly season leaf expansion\n26\n2026-02-20\n2026-10-07"
   },
   {
     "objectID": "generated/tree_205560.html#location-map",
@@ -4827,7 +4827,7 @@
     "href": "generated/tree_205560.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 772 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 772 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205560.html#observation-summary",
@@ -4841,7 +4841,7 @@
     "href": "generated/tree_205562.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205562\nCommon Name: paper birch\nPlant Nickname: 185 paper birch\nTag: 185\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 611 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n344\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n324\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n323\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n321\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n321\n2020-02-17\n2026-11-28\n\n\nColored leaves\n320\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n319\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n302\n2020-02-17\n2025-04-30\n\n\nFruits\n300\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n299\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n299\n2020-02-17\n2026-11-28\n\n\nEarly season leaf expansion\n17\n2026-02-19\n2026-11-28"
+    "text": "Tree ID: 205562\nCommon Name: paper birch\nPlant Nickname: 185 paper birch\nTag: 185\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 611 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n344\n2020-02-17\n2026-11-28\n\n\nFalling leaves\n324\n2020-02-17\n2026-11-28\n\n\nBreaking leaf buds\n323\n2020-02-17\n2026-11-28\n\n\nFlowers or flower buds\n321\n2020-02-17\n2026-11-28\n\n\nOpen flowers\n321\n2020-02-17\n2026-11-28\n\n\nColored leaves\n320\n2020-02-17\n2026-11-28\n\n\nRecent fruit or seed drop\n319\n2020-02-17\n2026-11-28\n\n\nIncreasing leaf size\n302\n2020-02-17\n2025-04-30\n\n\nFruits\n300\n2020-02-17\n2026-11-28\n\n\nPollen release (flowers)\n299\n2020-02-17\n2026-11-28\n\n\nRipe fruits\n299\n2020-02-17\n2026-11-28\n\n\nEarly season leaf expansion\n17\n2026-02-19\n2026-11-28"
   },
   {
     "objectID": "generated/tree_205562.html#location-map",
@@ -4855,7 +4855,7 @@
     "href": "generated/tree_205562.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 611 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 611 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205562.html#observation-summary",
@@ -4869,7 +4869,7 @@
     "href": "generated/tree_205564.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205564\nCommon Name: paper birch\nPlant Nickname: 187 paper birch\nTag: 187\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n451\n2020-02-17\n2026-11-22\n\n\nColored leaves\n434\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n431\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n417\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n409\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n408\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n408\n2020-02-17\n2026-11-22\n\n\nFruits\n399\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n399\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n396\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n388\n2020-02-17\n2025-11-19\n\n\nEarly season leaf expansion\n30\n2026-02-16\n2026-11-22"
+    "text": "Tree ID: 205564\nCommon Name: paper birch\nPlant Nickname: 187 paper birch\nTag: 187\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n451\n2020-02-17\n2026-11-22\n\n\nColored leaves\n434\n2020-02-17\n2026-11-22\n\n\nFalling leaves\n431\n2020-02-17\n2026-11-22\n\n\nBreaking leaf buds\n417\n2020-02-17\n2026-11-22\n\n\nFlowers or flower buds\n409\n2020-02-17\n2026-11-22\n\n\nOpen flowers\n408\n2020-02-17\n2026-11-22\n\n\nRecent fruit or seed drop\n408\n2020-02-17\n2026-11-22\n\n\nFruits\n399\n2020-02-17\n2026-11-22\n\n\nRipe fruits\n399\n2020-02-17\n2026-11-22\n\n\nPollen release (flowers)\n396\n2020-02-17\n2026-11-22\n\n\nIncreasing leaf size\n388\n2020-02-17\n2025-11-19\n\n\nEarly season leaf expansion\n30\n2026-02-16\n2026-11-22"
   },
   {
     "objectID": "generated/tree_205564.html#location-map",
@@ -4883,7 +4883,7 @@
     "href": "generated/tree_205564.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 862 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205564.html#observation-summary",
@@ -4897,7 +4897,7 @@
     "href": "generated/tree_205566.html",
     "title": "Tree Observations",
     "section": "",
-    "text": "Tree ID: 205566\nCommon Name: paper birch\nPlant Nickname: 189 paper birch\nTag: 189\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 953 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n524\n2020-02-17\n2026-12-01\n\n\nColored leaves\n503\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n494\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n494\n2020-02-19\n2026-12-01\n\n\nRecent fruit or seed drop\n472\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n467\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n464\n2020-02-17\n2026-12-01\n\n\nFruits\n454\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n451\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n448\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n49\n2026-02-20\n2026-12-01"
+    "text": "Tree ID: 205566\nCommon Name: paper birch\nPlant Nickname: 189 paper birch\nTag: 189\n\n\n\nThis map shows the location of this tree (red marker) and other trees of the same species (blue markers).\n\n\n\n\n\n\n\n\n\n\nFocusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 955 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nphenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n525\n2020-02-17\n2026-12-09\n\n\nColored leaves\n504\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n495\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n495\n2020-02-19\n2026-12-09\n\n\nRecent fruit or seed drop\n473\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n468\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n465\n2020-02-17\n2026-12-09\n\n\nFruits\n455\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n452\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n449\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n50\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205566.html#location-map",
@@ -4911,14 +4911,14 @@
     "href": "generated/tree_205566.html#leaf-phenology-details",
     "title": "Tree Observations",
     "section": "",
-    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7934 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 953 rows containing missing values or values outside the scale range\n(`geom_point()`)."
+    "text": "Focusing on leaf-related phenophases for this tree compared to the species.\n\n\nWarning: Removed 7938 rows containing missing values or values outside the scale range\n(`geom_point()`).\n\n\nWarning: Removed 955 rows containing missing values or values outside the scale range\n(`geom_point()`)."
   },
   {
     "objectID": "generated/tree_205566.html#observation-summary",
     "href": "generated/tree_205566.html#observation-summary",
     "title": "Tree Observations",
     "section": "",
-    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n524\n2020-02-17\n2026-12-01\n\n\nColored leaves\n503\n2020-02-19\n2026-12-01\n\n\nBreaking leaf buds\n494\n2020-02-17\n2026-12-01\n\n\nFalling leaves\n494\n2020-02-19\n2026-12-01\n\n\nRecent fruit or seed drop\n472\n2020-02-19\n2026-12-01\n\n\nFlowers or flower buds\n467\n2020-02-17\n2026-12-01\n\n\nOpen flowers\n464\n2020-02-17\n2026-12-01\n\n\nFruits\n454\n2020-02-17\n2026-12-01\n\n\nRipe fruits\n451\n2020-02-17\n2026-12-01\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-02\n\n\nPollen release (flowers)\n448\n2020-02-19\n2026-12-01\n\n\nEarly season leaf expansion\n49\n2026-02-20\n2026-12-01"
+    "text": "phenophase_description\nn_observations\nfirst_date\nlast_date\n\n\n\n\nLeaves\n525\n2020-02-17\n2026-12-09\n\n\nColored leaves\n504\n2020-02-19\n2026-12-09\n\n\nBreaking leaf buds\n495\n2020-02-17\n2026-12-09\n\n\nFalling leaves\n495\n2020-02-19\n2026-12-09\n\n\nRecent fruit or seed drop\n473\n2020-02-19\n2026-12-09\n\n\nFlowers or flower buds\n468\n2020-02-17\n2026-12-09\n\n\nOpen flowers\n465\n2020-02-17\n2026-12-09\n\n\nFruits\n455\n2020-02-17\n2026-12-09\n\n\nRipe fruits\n452\n2020-02-17\n2026-12-09\n\n\nPollen release (flowers)\n449\n2020-02-19\n2026-12-09\n\n\nIncreasing leaf size\n448\n2020-02-17\n2025-12-02\n\n\nEarly season leaf expansion\n50\n2026-02-20\n2026-12-09"
   },
   {
     "objectID": "generated/tree_205568.html",
